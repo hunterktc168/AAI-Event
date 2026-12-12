@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Collaborative Intelligence Architecture (CIA / AAI) — 15–17 September 2027, Phnom Penh</title>
+<meta name="description" content="Three-day summit on Collaborative Intelligence Architecture (CIA), also known as AAI—artificial intelligence, machine learning, and human-AI collaboration. 15–17 September 2027 at Chaktomuk Hall, Phnom Penh.">
+<meta property="og:title" content="Collaborative Intelligence Architecture (CIA / AAI) — 15–17 September 2027, Phnom Penh">
+<meta property="og:description" content="Three-day summit on Collaborative Intelligence Architecture (CIA / AAI), machine learning, and human-AI collaboration.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+<script>
+  (function () {
+    try {
+      var saved = localStorage.getItem("cia_aai.theme");
+      var theme = (saved === "light" || saved === "dark") ? saved : "dark";
+      document.documentElement.setAttribute("data-theme", theme);
+      if (theme === "dark") document.documentElement.classList.add("dark");
+      else document.documentElement.classList.remove("dark");
+    } catch (e) {}
+  })();
+</script>
+<link rel="stylesheet" href="./index.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header" role="banner" id="site-header">
+  <div class="container header-inner">
+    <a class="logo-link" href="#/" aria-label="Collaborative Intelligence Architecture (CIA / AAI), front page" id="header-logo-link"></a>
+    <nav class="main-nav" aria-label="Main navigation" id="header-nav"></nav>
+    <div class="header-actions">
+      <button type="button" class="btn-secondary btn-sm about-trigger-btn" id="about-doc-btn-header" aria-haspopup="dialog" aria-controls="about-doc-dialog" title="Read application overview and tech stack">
+        <span class="about-btn-icon" aria-hidden="true"></span>
+        <span>About</span>
+      </button>
+      <button type="button" class="icon-btn theme-toggle-btn" id="theme-toggle-desktop" aria-label="Switch to light mode" title="Toggle dark/light mode">
+        <span class="theme-icon-wrap" aria-hidden="true"></span>
+      </button>
+      <a class="btn-primary btn-sm desktop-only-cta" href="#/tickets" id="header-cta">
+        <span class="btn-inner">
+          <span class="btn-icon-slot" aria-hidden="true"></span>
+          <span>Get Passes</span>
+        </span>
+      </a>
+      <button type="button" class="icon-btn menu-btn" id="menu-open-btn" aria-expanded="false" aria-controls="menu" aria-label="Open navigation menu">
+        <span class="menu-icon-wrap" aria-hidden="true"></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="menu-overlay" id="menu" role="dialog" aria-modal="true" aria-label="Navigation menu">
+  <div class="menu-overlay-top container">
+    <a class="logo-link" href="#/" aria-label="Collaborative Intelligence Architecture (CIA / AAI), front page" id="menu-logo-link"></a>
+    <div class="header-actions">
+      <button type="button" class="icon-btn theme-toggle-btn" id="theme-toggle-mobile" aria-label="Switch to light mode">
+        <span class="theme-icon-wrap" aria-hidden="true"></span>
+      </button>
+      <button type="button" class="icon-btn menu-btn" id="menu-close-btn" aria-label="Close navigation menu">
+        <span class="close-icon-wrap" aria-hidden="true"></span>
+      </button>
+    </div>
+  </div>
+  <div class="container menu-overlay-body">
+    <nav class="menu-overlay-links" aria-label="Mobile navigation" id="menu-nav"></nav>
+    <div class="menu-overlay-footer">
+      <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+        <button type="button" class="btn-secondary btn-sm about-trigger-btn" id="about-doc-btn-mobile" aria-haspopup="dialog" aria-controls="about-doc-dialog">
+          <span class="about-btn-icon" aria-hidden="true"></span>
+          <span>About App</span>
+        </button>
+        <button type="button" class="btn-secondary btn-sm" id="motion-toggle-mobile" aria-pressed="true"></button>
+      </div>
+      <a class="btn-primary" href="#/tickets" id="menu-tickets-btn">
+        <span class="btn-inner">
+          <span class="btn-icon-slot" aria-hidden="true"></span>
+          <span>Get Passes</span>
+        </span>
+      </a>
+    </div>
+  </div>
+</div>
+
+<main id="main" tabindex="-1"></main>
+
+<dialog class="about-doc-dialog" id="about-doc-dialog" aria-labelledby="about-doc-title"></dialog>
+
+<footer class="site-footer" role="contentinfo" id="site-footer"></footer>
+
+<button type="button" class="top-btn" id="top-btn" aria-label="Back to top">
+  <span class="top-btn-icon" aria-hidden="true"></span>
+  <span>Top</span>
+</button>
+
+<div id="tip" role="tooltip" class="t-micro"></div>
+
+<script type="module" src="./src/main.ts"></script>
+</body>
+</html>
